@@ -1,0 +1,11 @@
+{
+  "dockerfile_lines": [],
+  "graphs": {
+    "researcher": "./src/agents/researcher.py:researcher",
+    "planner": "./src/agents/planner.py:planner",
+    "supervisor": "./src/agents/supervisor.py:supervisor"
+  },
+  "python_version": "3.13",
+  "env": "./.env",
+  "dependencies": ["."]
+}

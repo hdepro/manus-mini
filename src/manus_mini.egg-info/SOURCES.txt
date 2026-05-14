@@ -1,0 +1,17 @@
+README.md
+pyproject.toml
+src/agents/planner.py
+src/agents/researcher.py
+src/agents/runner.py
+src/example/system_prompt.py
+src/manus_mini.egg-info/PKG-INFO
+src/manus_mini.egg-info/SOURCES.txt
+src/manus_mini.egg-info/dependency_links.txt
+src/manus_mini.egg-info/requires.txt
+src/manus_mini.egg-info/top_level.txt
+src/models/__init__.py
+src/models/chat_model.py
+src/prompts/__init__.py
+src/prompts/template.py
+src/tools/web_crawl.py
+src/tools/web_search.py
